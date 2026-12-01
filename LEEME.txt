@@ -1,0 +1,41 @@
+ATLAS DE LA VERGÜENZA — cómo publicarlo en Vercel
+==================================================
+
+El sitio es un solo archivo: index.html
+(todo está adentro: textos, estilos, interactividad)
+
+------------------------------------------------------
+OPCIÓN A — Arrastrar la carpeta (la más simple)
+------------------------------------------------------
+1. Entrá a https://vercel.com y creá una cuenta gratis
+   (podés entrar con tu email o con Google).
+2. En el panel, tocá "Add New..." -> "Project".
+3. Buscá la opción de importar/arrastrar (Deploy).
+   Arrastrá ESTA CARPETA entera (la que contiene index.html).
+4. Tocá "Deploy".
+5. En segundos te da un enlace tipo:
+   https://atlas-de-la-verguenza.vercel.app
+   Ese es tu sitio online. Listo.
+
+------------------------------------------------------
+OPCIÓN B — Con GitHub (mejor si vas a ir actualizando)
+------------------------------------------------------
+1. Subí esta carpeta a un repositorio de GitHub.
+2. En Vercel: "Add New..." -> "Project" -> "Import"
+   desde tu GitHub -> elegí el repo -> "Deploy".
+3. Cada vez que cambies algo en GitHub, Vercel republica solo.
+
+------------------------------------------------------
+ACTUALIZAR EL SITIO MÁS ADELANTE
+------------------------------------------------------
+- Opción A: volvé a arrastrar la carpeta con el index.html nuevo.
+- Opción B: actualizás el archivo en GitHub y se republica solo.
+
+------------------------------------------------------
+DOMINIO PROPIO (opcional, para después)
+------------------------------------------------------
+En Vercel -> tu proyecto -> Settings -> Domains
+podés conectar un dominio como atlasdelaverguenza.com
+si algún día comprás uno.
+
+Correo del proyecto: atlasverguenza@gmail.com
